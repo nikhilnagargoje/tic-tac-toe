@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tic Tac Toe</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-light d-flex justify-content-center align-items-center vh-100">
+
+  <div class="text-center">
+    <h1 class="mb-4">Tic Tac Toe</h1>
+
+    <div class="mb-3">
+      <label for="modeSelect" class="form-label">Select Mode:</label>
+      <select id="modeSelect" class="form-select w-auto mx-auto">
+        <option value="human">Human vs Human</option>
+        <option value="computer">Human vs Computer</option>
+      </select>
+    </div>
+
+    <div id="status" class="mb-3 fs-5"></div>
+
+    <div class="board d-grid mx-auto position-relative">
+      <div class="cell" data-cell></div>
+      <div class="cell" data-cell></div>
+      <div class="cell" data-cell></div>
+      <div class="cell" data-cell></div>
+      <div class="cell" data-cell></div>
+      <div class="cell" data-cell></div>
+      <div class="cell" data-cell></div>
+      <div class="cell" data-cell></div>
+      <div class="cell" data-cell></div>
+
+      <div id="winning-line"></div>
+    </div>
+
+    <div class="mt-4">
+      <h4>Scoreboard</h4>
+      <p>X Wins: <span id="xScore">0</span> | O Wins: <span id="oScore">0</span> | Draws: <span id="drawScore">0</span></p>
+    </div>
+
+    <!-- Buttons -->
+    <button id="restartButton" class="btn btn-primary mt-3">Restart Game</button>
+    <button id="resetScoreButton" class="btn btn-danger mt-3">Reset Scoreboard</button>
+  </div>
+
+  <!-- Confetti library -->
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
